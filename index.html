@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Физика: Парообразование - Учебный проект</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- ШАПКА -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="#title" class="logo">
+                    <i class="fas fa-atom"></i>
+                    <span>Физика: Парообразование</span>
+                </a>
+                <nav>
+                    <ul class="nav-list">
+                        <li><a href="#title" class="nav-btn active"><i class="fas fa-home"></i> Титульный лист</a></li>
+                        <li><a href="#evaporation" class="nav-btn"><i class="fas fa-tint"></i> Испарение</a></li>
+                        <li><a href="#boiling" class="nav-btn"><i class="fas fa-thermometer-full"></i> Кипение</a></li>
+                        <li><a href="#condensation" class="nav-btn"><i class="fas fa-cloud"></i> Конденсация</a></li>
+                        <li><a href="#factors" class="nav-btn"><i class="fas fa-chart-line"></i> Факторы влияния</a></li>
+                        <li><a href="#applications" class="nav-btn"><i class="fas fa-industry"></i> Применение</a></li>
+                    </ul>
+                </nav>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ -->
+    <main class="container">
+        <!-- ТИТУЛЬНАЯ СТРАНИЦА -->
+        <section id="title" class="page active">
+            <div class="title-page">
+                <div class="title-header">
+                    <div class="school-badge">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h1 class="main-title">Парообразование</h1>
+                    <p class="subtitle">Исследовательский проект по физике</p>
+                    <div class="title-divider"></div>
+                </div>
+                
+                <div class="title-content">
+                    <div class="project-info">
+                        <div class="info-card student-card">
+                            <div class="card-icon">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <h3>Выполнил</h3>
+                            <div class="card-content">
+                                <p class="role">Ученик 8В класса</p>
+                                <p class="name">Зайцев Алексей</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card teacher-card">
+                            <div class="card-icon">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                            <h3>Проверила</h3>
+                            <div class="card-content">
+                                <p class="role">Учитель физики</p>
+                                <p class="name">Булаткина Ольга Евгеньевна</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="school-info">
+                        <div class="school-card">
+                            <div class="school-icon">
+                                <i class="fas fa-school"></i>
+                            </div>
+                            <h3>МБОУ ЦО №6</h3>
+                            <div class="details">
+                                <p><i class="fas fa-calendar-alt"></i> 2025-2026 учебный год</p>
+                                <p><i class="fas fa-book"></i> Физика, 8 класс</p>
+                                <p><i class="fas fa-clock"></i> Раздел: Тепловые явления</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="navigation-start">
+                        <p>Для начала изучения темы выберите раздел в меню выше</p>
+                        <div class="start-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ИСПАРЕНИЕ -->
+        <section id="evaporation" class="page">
+            <div class="page-header">
+                <h2><i class="fas fa-tint"></i> Испарение</h2>
+                <p class="page-subtitle">Процесс перехода жидкости в пар с её поверхности</p>
+            </div>
+            
+            <div class="page-content">
+                <div class="content-block">
+                    <h3><i class="fas fa-info-circle"></i> Что такое испарение?</h3>
+                    <p>Испарение — это процесс перехода молекул жидкости в пар с её поверхности при любой температуре.</p>
+                    
+                    <div class="feature-box">
+                        <h4><i class="fas fa-star"></i> Особенности испарения:</h4>
+                        <div class="features-grid">
+                            <div class="feature-item">
+                                <div class="feature-icon temp-icon">
+                                    <i class="fas fa-thermometer-half"></i>
+                                </div>
+                                <h5>При любой температуре</h5>
+                                <p>Происходит даже при комнатной температуре</p>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon surface-icon">
+                                    <i class="fas fa-expand-alt"></i>
+                                </div>
+                                <h5>Только с поверхности</h5>
+                                <p>Молекулы покидают жидкость с её поверхности</p>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon cool-icon">
+                                    <i class="fas fa-snowflake"></i>
+                                </div>
+                                <h5>Охлаждение жидкости</h5>
+                                <p>При испарении жидкость теряет энергию и охлаждается</p>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon speed-icon">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                </div>
+                                <h5>Зависит от условий</h5>
+                                <p>Скорость зависит от температуры, площади и ветра</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="content-block">
+                    <h3><i class="fas fa-cogs"></i> Механизм испарения</h3>
+                    <div class="mechanism-explanation">
+                        <div class="molecule-demo">
+                            <div class="liquid-container">
+                                <div class="liquid">
+                                    <div class="molecule slow"></div>
+                                    <div class="molecule medium"></div>
+                                    <div class="molecule fast"></div>
+                                    <div class="molecule escaping"></div>
+                                </div>
+                                <div class="surface"></div>
+                                <div class="vapor">
+                                    <div class="vapor-molecule"></div>
+                                    <div class="vapor-molecule"></div>
+                                </div>
+                            </div>
+                            <div class="demo-legend">
+                                <div class="legend-item">
+                                    <span class="legend-dot slow-dot"></span>
+                                    <span>Медленные молекулы</span>
+                                </div>
+                                <div class="legend-item">
+                                    <span class="legend-dot fast-dot"></span>
+                                    <span>Быстрые молекулы</span>
+                                </div>
+                                <div class="legend-item">
+                                    <span class="legend-dot escape-dot"></span>
+                                    <span>Улетающие молекулы</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="explanation-text">
+                            <p>Молекулы жидкости находятся в постоянном движении. Наиболее быстрые молекулы обладают достаточной энергией, чтобы преодолеть притяжение соседних молекул и покинуть поверхность жидкости.</p>
+                            <div class="key-point">
+                                <i class="fas fa-lightbulb"></i>
+                                <p>Чем выше температура, тем больше быстрых молекул и интенсивнее испарение.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="content-block">
+                    <h3><i class="fas fa-globe-americas"></i> Примеры в природе и жизни</h3>
+                    <div class="examples-grid">
+                        <div class="example-card">
+                            <div class="example-visual drying-puddle">
+                                <div class="puddle"></div>
+                                <div class="sun"></div>
+                                <div class="vapor-cloud"></div>
+                            </div>
+                            <div class="example-content">
+                                <h4>Высыхание луж</h4>
+                                <p>После дождя вода из луж испаряется под действием солнца и ветра.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-visual laundry">
+                                <div class="shirt"></div>
+                                <div class="wind"></div>
+                                <div class="droplet"></div>
+                            </div>
+                            <div class="example-content">
+                                <h4>Сушка белья</h4>
+                                <p>Вода испаряется с ткани под действием ветра и тепла.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-visual sweating">
+                                <div class="person"></div>
+                                <div class="sweat-drop"></div>
+                                <div class="cool-effect"></div>
+                            </div>
+                            <div class="example-content">
+                                <h4>Потение человека</h4>
+                                <p>Испарение пота с кожи охлаждает тело.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-visual plant">
+                                <div class="leaf"></div>
+                                <div class="water-flow"></div>
+                                <div class="transpiration"></div>
+                            </div>
+                            <div class="example-content">
+                                <h4>Транспирация растений</h4>
+                                <p>Растения испаряют воду через листья.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- КИПЕНИЕ -->
+        <section id="boiling" class="page">
+            <div class="page-header">
+                <h2><i class="fas fa-thermometer-full"></i> Кипение</h2>
+                <p class="page-subtitle">Интенсивное парообразование во всем объеме жидкости</p>
+            </div>
+            
+            <div class="page-content">
+                <div class="content-block">
+                    <h3><i class="fas fa-info-circle"></i> Что такое кипение?</h3>
+                    <p>Кипение — это процесс парообразования, происходящий во всем объеме жидкости при достижении температуры кипения.</p>
+                    
+                    <div class="comparison-box">
+                        <h4><i class="fas fa-balance-scale"></i> Сравнение испарения и кипения:</h4>
+                        <div class="comparison-table">
+                            <div class="comparison-header">
+                                <div class="comparison-col">Характеристика</div>
+                                <div class="comparison-col">Испарение</div>
+                                <div class="comparison-col">Кипение</div>
+                            </div>
+                            <div class="comparison-row">
+                                <div class="comparison-col">Место</div>
+                                <div class="comparison-col">Только с поверхности</div>
+                                <div class="comparison-col">Во всем объеме</div>
+                            </div>
+                            <div class="comparison-row">
+                                <div class="comparison-col">Температура</div>
+                                <div class="comparison-col">При любой температуре</div>
+                                <div class="comparison-col">При строгой температуре кипения</div>
+                            </div>
+                            <div class="comparison-row">
+                                <div class="comparison-col">Процесс</div>
+                                <div class="comparison-col">Молекулы покидают поверхность</div>
+                                <div class="comparison-col">Образуются пузырьки пара</div>
+                            </div>
+                            <div class="comparison-row">
+                                <div class="comparison-col">Температура жидкости</div>
+                                <div class="comparison-col">Понижается</div>
+                                <div class="comparison-col">Не меняется</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="content-block">
+                    <h3><i class="fas fa-sliders-h"></i> Зависимость температуры кипения от давления</h3>
+                    
+                    <div class="interactive-slider">
+                        <div class="slider-info">
+                            <div class="pressure-info">
+                                <h4>Давление: <span id="pressureValue">101.3</span> кПа</h4>
+                                <div class="pressure-scale">
+                                    <span>Низкое (10 кПа)</span>
+                                    <span>Нормальное (101.3 кПа)</span>
+                                    <span>Высокое (200 кПа)</span>
+                                </div>
+                            </div>
+                            
+                            <div class="slider-container">
+                                <input type="range" id="pressureSlider" min="10" max="200" value="101.3" step="0.1" class="pressure-slider">
+                            </div>
+                            
+                            <div class="temperature-info">
+                                <h4>Температура кипения воды: <span id="boilingTemp">100.0</span> °C</h4>
+                                <div class="temp-visual">
+                                    <div class="thermometer">
+                                        <div class="thermometer-scale">
+                                            <div class="mercury" id="thermometerMercury"></div>
+                                        </div>
+                                        <div class="temp-labels">
+                                            <span>0°C</span>
+                                            <span>50°C</span>
+                                            <span>100°C</span>
+                                            <span>150°C</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="real-examples">
+                            <h4><i class="fas fa-mountain"></i> Примеры из жизни:</h4>
+                            <div class="examples-list">
+                                <div class="example-item">
+                                    <div class="example-icon">
+                                        <i class="fas fa-mountain"></i>
+                                    </div>
+                                    <div class="example-text">
+                                        <h5>Высокогорье (≈60 кПа)</h5>
+                                        <p>Вода кипит при ≈86°C</p>
+                                    </div>
+                                </div>
+                                <div class="example-item">
+                                    <div class="example-icon">
+                                        <i class="fas fa-umbrella-beach"></i>
+                                    </div>
+                                    <div class="example-text">
+                                        <h5>Уровень моря (101.3 кПа)</h5>
+                                        <p>Вода кипит при 100°C</p>
+                                    </div>
+                                </div>
+                                <div class="example-item">
+                                    <div class="example-icon">
+                                        <i class="fas fa-prescription-bottle"></i>
+                                    </div>
+                                    <div class="example-text">
+                                        <h5>Автоклав (200 кПа)</h5>
+                                        <p>Вода кипит при ≈120°C</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="content-block">
+                    <h3><i class="fas fa-flask"></i> Температуры кипения разных веществ</h3>
+                    <div class="substances-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Вещество</th>
+                                    <th>Температура кипения</th>
+                                    <th>Особенности</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="substance">
+                                            <div class="substance-icon water">
+                                                <i class="fas fa-tint"></i>
+                                            </div>
+                                            <span>Вода (H₂O)</span>
+                                        </div>
+                                    </td>
+                                    <td class="temp-cell">100 °C</td>
+                                    <td>Нормальное давление (101.3 кПа)</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="substance">
+                                            <div class="substance-icon alcohol">
+                                                <i class="fas fa-wine-bottle"></i>
+                                            </div>
+                                            <span>Спирт этиловый</span>
+                                        </div>
+                                    </td>
+                                    <td class="temp-cell">78 °C</td>
+                                    <td>Быстро испаряется, используется в термометрах</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="substance">
+                                            <div class="substance-icon mercury">
+                                                <i class="fas fa-weight"></i>
+                                            </div>
+                                            <span>Ртуть (Hg)</span>
+                                        </div>
+                                    </td>
+                                    <td class="temp-cell">357 °C</td>
+                                    <td>Очень высокая температура кипения</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="substance">
+                                            <div class="substance-icon nitrogen">
+                                                <i class="fas fa-snowflake"></i>
+                                            </div>
+                                            <span>Азот (N₂)</span>
+                                        </div>
+                                    </td>
+                                    <td class="temp-cell">-196 °C</td>
+                                    <td>Криогенная жидкость, используется для заморозки</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="substance">
+                                            <div class="substance-icon oil">
+                                                <i class="fas fa-oil-can"></i>
+                                            </div>
+                                            <span>Подсолнечное масло</span>
+                                        </div>
+                                    </td>
+                                    <td class="temp-cell">≈250 °C</td>
+                                    <td>Высокая температура позволяет жарить продукты</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- КОНДЕНСАЦИЯ -->
+        <section id="condensation" class="page">
+            <div class="page-header">
+                <h2><i class="fas fa-cloud"></i> Конденсация</h2>
+                <p class="page-subtitle">Процесс перехода пара в жидкость</p>
+            </div>
+            
+            <div class="page-content">
+                <div class="content-block">
+                    <h3><i class="fas fa-info-circle"></i> Что такое конденсация?</h3>
+                    <p>Конденсация — это процесс перехода вещества из газообразного состояния в жидкое, обратный парообразованию.</p>
+                    
+                    <div class="process-box">
+                        <div class="process-diagram">
+                            <div class="condensation-process">
+                                <div class="vapor-particles">
+                                    <div class="particle"></div>
+                                    <div class="particle"></div>
+                                    <div class="particle"></div>
+                                    <div class="particle"></div>
+                                    <div class="particle"></div>
+                                </div>
+                                <div class="cold-surface">
+                                    <div class="droplet forming"></div>
+                                    <div class="droplet"></div>
+                                    <div class="droplet growing"></div>
+                                </div>
+                                <div class="process-arrow">
+                                    <i class="fas fa-arrow-down"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="process-description">
+                            <h4><i class="fas fa-snowflake"></i> Как происходит конденсация?</h4>
+                            <ol class="process-steps">
+                                <li>Пар охлаждается ниже температуры насыщения</li>
+                                <li>Молекулы пара теряют энергию и замедляются</li>
+                                <li>Начинается образование капель на центрах конденсации</li>
+                                <li>Капли растут и сливаются в более крупные</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="content-block">
+                    <h3><i class="fas fa-cloud-rain"></i> Примеры конденсации в природе</h3>
+                    <div class="nature-examples">
+                        <div class="nature-card cloud-card">
+                            <div class="nature-visual">
+                                <div class="cloud"></div>
+                                <div class="rain-drop"></div>
+                                <div class="rain-drop"></div>
+                                <div class="rain-drop"></div>
+                            </div>
+                            <div class="nature-content">
+                                <h4><i class="fas fa-cloud"></i> Образование облаков и дождя</h4>
+                                <p>Водяной пар в атмосфере конденсируется на частицах пыли, образуя облака. При дальнейшей конденсации образуются капли дождя.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="nature-card dew-card">
+                            <div class="nature-visual">
+                                <div class="grass"></div>
+                                <div class="dew-drop"></div>
+                                <div class="dew-drop"></div>
+                                <div class="dew-drop"></div>
+                            </div>
+                            <div class="nature-content">
+                                <h4><i class="fas fa-leaf"></i> Образование росы</h4>
+                                <p>Ночью поверхность земли и растений охлаждается. Водяной пар из воздуха конденсируется, образуя капли росы.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="nature-card fog-card">
+                            <div class="nature-visual">
+                                <div class="fog"></div>
+                                <div class="tree"></div>
+                            </div>
+                            <div class="nature-content">
+                                <h4><i class="fas fa-smog"></i> Образование тумана</h4>
+                                <p>При резком охлаждении воздуха водяной пар конденсируется в мельчайшие капли, образуя туман.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="nature-card window-card">
+                            <div class="nature-visual">
+                                <div class="window"></div>
+                                <div class="condensation-drops"></div>
+                            </div>
+                            <div class="nature-content">
+                                <h4><i class="fas fa-window-maximize"></i> Запотевание окон</h4>
+                                <p>Теплый влажный воздух в помещении соприкасается с холодным стеклом, и пар конденсируется на поверхности.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="content-block">
+                    <h3><i class="fas fa-calculator"></i> Теплота парообразования и конденсации</h3>
+                    <div class="heat-calculation">
+                        <div class="formula-card">
+                            <div class="formula-header">
+                                <h4>Формула</h4>
+                                <div class="formula-icon">
+                                    <i class="fas fa-square-root-alt"></i>
+                                </div>
+                            </div>
+                            <div class="formula-body">
+                                <div class="main-formula">Q = L × m</div>
+                                <div class="formula-variables">
+                                    <div class="variable">
+                                        <span class="var-symbol">Q</span>
+                                        <span class="var-desc">— количество теплоты [Дж]</span>
+                                    </div>
+                                    <div class="variable">
+                                        <span class="var-symbol">L</span>
+                                        <span class="var-desc">— удельная теплота парообразования [Дж/кг]</span>
+                                    </div>
+                                    <div class="variable">
+                                        <span class="var-symbol">m</span>
+                                        <span class="var-desc">— масса вещества [кг]</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="water-example">
+                            <h4><i class="fas fa-tint"></i> Для воды при 100°C:</h4>
+                            <div class="example-content">
+                                <p class="heat-value">L = 2 260 000 Дж/кг</p>
+                                <div class="calculation">
+                                    <p>Это значит, что для превращения 1 кг воды в пар при 100°C требуется:</p>
+                                    <div class="result">2.26 МДж теплоты</div>
+                                    <p class="note">Такое же количество теплоты выделяется при конденсации 1 кг пара.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ФАКТОРЫ ВЛИЯНИЯ -->
+        <section id="factors" class="page">
+            <div class="page-header">
+                <h2><i class="fas fa-chart-line"></i> Факторы влияния</h2>
+                <p class="page-subtitle">Что ускоряет или замедляет процессы парообразования</p>
+            </div>
+            
+            <div class="page-content">
+                <div class="content-block">
+                    <h3><i class="fas fa-sliders-h"></i> Факторы, влияющие на скорость испарения</h3>
+                    <div class="factors-grid">
+                        <div class="factor-card">
+                            <div class="factor-header temperature-factor">
+                                <div class="factor-icon">
+                                    <i class="fas fa-thermometer-half"></i>
+                                </div>
+                                <h4>Температура жидкости</h4>
+                            </div>
+                            <div class="factor-body">
+                                <p>Чем выше температура, тем быстрее испарение.</p>
+                                <div class="factor-visual">
+                                    <div class="temp-comparison">
+                                        <div class="temp-item cold">
+                                            <div class="temp-label">20°C</div>
+                                            <div class="evap-rate slow"></div>
+                                        </div>
+                                        <div class="temp-item medium">
+                                            <div class="temp-label">50°C</div>
+                                            <div class="evap-rate medium"></div>
+                                        </div>
+                                        <div class="temp-item hot">
+                                            <div class="temp-label">80°C</div>
+                                            <div class="evap-rate fast"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="factor-card">
+                            <div class="factor-header surface-factor">
+                                <div class="factor-icon">
+                                    <i class="fas fa-expand-alt"></i>
+                                </div>
+                                <h4>Площадь поверхности</h4>
+                            </div>
+                            <div class="factor-body">
+                                <p>Чем больше площадь, тем больше молекул могут покинуть жидкость одновременно.</p>
+                                <div class="factor-visual">
+                                    <div class="surface-comparison">
+                                        <div class="surface-item small">
+                                            <div class="surface-label">Малая площадь</div>
+                                            <div class="evap-rate slow"></div>
+                                        </div>
+                                        <div class="surface-item large">
+                                            <div class="surface-label">Большая площадь</div>
+                                            <div class="evap-rate fast"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="factor-card">
+                            <div class="factor-header wind-factor">
+                                <div class="factor-icon">
+                                    <i class="fas fa-wind"></i>
+                                </div>
+                                <h4>Движение воздуха</h4>
+                            </div>
+                            <div class="factor-body">
+                                <p>Ветер уносит насыщенный пар, уменьшая его концентрацию над поверхностью.</p>
+                                <div class="factor-visual">
+                                    <div class="wind-comparison">
+                                        <div class="wind-item calm">
+                                            <div class="wind-label">Спокойный воздух</div>
+                                            <div class="wind-icon"><i class="fas fa-wind"></i></div>
+                                            <div class="evap-rate slow"></div>
+                                        </div>
+                                        <div class="wind-item windy">
+                                            <div class="wind-label">Ветрено</div>
+                                            <div class="wind-icon windy-icon"><i class="fas fa-wind"></i></div>
+                                            <div class="evap-rate fast"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="factor-card">
+                            <div class="factor-header humidity-factor">
+                                <div class="factor-icon">
+                                    <i class="fas fa-tint"></i>
+                                </div>
+                                <h4>Влажность воздуха</h4>
+                            </div>
+                            <div class="factor-body">
+                                <p>Чем выше влажность, тем медленнее испарение.</p>
+                                <div class="factor-visual">
+                                    <div class="humidity-comparison">
+                                        <div class="humidity-item dry">
+                                            <div class="humidity-label">Сухой воздух</div>
+                                            <div class="humidity-value">30%</div>
+                                            <div class="evap-rate fast"></div>
+                                        </div>
+                                        <div class="humidity-item humid">
+                                            <div class="humidity-label">Влажный воздух</div>
+                                            <div class="humidity-value">90%</div>
+                                            <div class="evap-rate slow"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="content-block">
+                    <h3><i class="fas fa-balance-scale"></i> Сводная таблица влияния факторов</h3>
+                    <div class="summary-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Фактор</th>
+                                    <th>Влияние на испарение</th>
+                                    <th>Влияние на кипение</th>
+                                    <th>Объяснение</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>↑ Температура</td>
+                                    <td class="increase">↑ Ускоряет</td>
+                                    <td class="no-effect">Не влияет*</td>
+                                    <td>Больше молекул имеют энергию для испарения</td>
+                                </tr>
+                                <tr>
+                                    <td>↑ Площадь поверхности</td>
+                                    <td class="increase">↑ Ускоряет</td>
+                                    <td class="no-effect">Не влияет</td>
+                                    <td>Больше молекул одновременно могут покинуть жидкость</td>
+                                </tr>
+                                <tr>
+                                    <td>↑ Движение воздуха</td>
+                                    <td class="increase">↑ Ускоряет</td>
+                                    <td class="no-effect">Не влияет</td>
+                                    <td>Ветер уносит насыщенный пар от поверхности</td>
+                                </tr>
+                                <tr>
+                                    <td>↑ Давление</td>
+                                    <td class="decrease">↓ Замедляет</td>
+                                    <td class="increase">↑ Повышает темп. кипения</td>
+                                    <td>Молекулам труднее покинуть жидкость</td>
+                                </tr>
+                                <tr>
+                                    <td>↑ Влажность воздуха</td>
+                                    <td class="decrease">↓ Замедляет</td>
+                                    <td class="no-effect">Не влияет</td>
+                                    <td>Воздух уже насыщен паром</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="table-note">* При кипении температура жидкости не меняется при постоянном давлении</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПРИМЕНЕНИЕ -->
+        <section id="applications" class="page">
+            <div class="page-header">
+                <h2><i class="fas fa-industry"></i> Применение</h2>
+                <p class="page-subtitle">Практическое использование процессов парообразования и конденсации</p>
+            </div>
+            
+            <div class="page-content">
+                <div class="content-block">
+                    <h3><i class="fas fa-cogs"></i> Применение в технике и промышленности</h3>
+                    <div class="applications-grid">
+                        <div class="application-card">
+                            <div class="app-icon power-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="app-content">
+                                <h4>Тепловые электростанции</h4>
+                                <p>Вода превращается в пар, который вращает турбины генераторов. После турбины пар конденсируется и возвращается в котел.</p>
+                                <div class="app-process">
+                                    <div class="process-step">Нагрев воды</div>
+                                    <div class="process-arrow">→</div>
+                                    <div class="process-step">Парообразование</div>
+                                    <div class="process-arrow">→</div>
+                                    <div class="process-step">Турбина</div>
+                                    <div class="process-arrow">→</div>
+                                    <div class="process-step">Конденсация</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="application-card">
+                            <div class="app-icon fridge-icon">
+                                <i class="fas fa-snowflake"></i>
+                            </div>
+                            <div class="app-content">
+                                <h4>Холодильники и кондиционеры</h4>
+                                <p>Хладагент испаряется, забирая тепло из камеры, затем конденсируется, отдавая тепло наружу.</p>
+                                <div class="cooling-cycle">
+                                    <div class="cycle-step evaporate">
+                                        <i class="fas fa-arrow-up"></i>
+                                        <span>Испарение (охлаждение)</span>
+                                    </div>
+                                    <div class="cycle-step condense">
+                                        <i class="fas fa-arrow-down"></i>
+                                        <span>Конденсация (нагрев)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="application-card">
+                            <div class="app-icon distillation-icon">
+                                <i class="fas fa-prescription-bottle"></i>
+                            </div>
+                            <div class="app-content">
+                                <h4>Дистилляция</h4>
+                                <p>Метод разделения смесей по температурам кипения. Используется для получения чистой воды, спирта, нефтепродуктов.</p>
+                                <div class="distillation-process">
+                                    <div class="distillation-step">Нагрев смеси</div>
+                                    <div class="distillation-arrow">→</div>
+                                    <div class="distillation-step">Испарение</div>
+                                    <div class="distillation-arrow">→</div>
+                                    <div class="distillation-step">Конденсация</div>
+                                    <div class="distillation-arrow">→</div>
+                                    <div class="distillation-step">Чистый продукт</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="application-card">
+                            <div class="app-icon cooking-icon">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <div class="app-content">
+                                <h4>Кулинария</h4>
+                                <p>Варка, жарка, приготовление на пару, выпаривание - все используют процессы парообразования.</p>
+                                <ul class="cooking-methods">
+                                    <li><i class="fas fa-temperature-high"></i> Варка (100°C)</li>
+                                    <li><i class="fas fa-cloud"></i> Приготовление на пару</li>
+                                    <li><i class="fas fa-fire"></i> Жарка (масло 250°C)</li>
+                                    <li><i class="fas fa-concentrate"></i> Выпаривание</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="content-block">
+                    <h3><i class="fas fa-flask"></i> Лабораторная работа</h3>
+                    <div class="lab-work">
+                        <div class="lab-intro">
+                            <h4>Исследование зависимости температуры кипения от давления</h4>
+                            <p>Проверьте, как меняется температура кипения воды при изменении давления с помощью интерактивного эксперимента.</p>
+                        </div>
+                        
+                        <div class="lab-experiment">
+                            <div class="experiment-setup">
+                                <div class="setup-diagram">
+                                    <div class="flask">
+                                        <div class="water"></div>
+                                        <div class="bubble"></div>
+                                        <div class="bubble"></div>
+                                    </div>
+                                    <div class="pressure-gauge">
+                                        <div class="gauge-needle"></div>
+                                        <div class="gauge-scale">
+                                            <span>Низкое</span>
+                                            <span>Высокое</span>
+                                        </div>
+                                    </div>
+                                    <div class="thermometer-lab">
+                                        <div class="lab-mercury"></div>
+                                        <div class="lab-scale">
+                                            <span>0</span>
+                                            <span>100</span>
+                                            <span>200</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="experiment-controls">
+                                <h5>Регулируйте давление:</h5>
+                                <div class="pressure-control">
+                                    <button class="control-btn decrease-pressure">
+                                        <i class="fas fa-minus"></i> Уменьшить давление
+                                    </button>
+                                    <div class="current-pressure">
+                                        <span>Текущее давление: </span>
+                                        <span id="labPressure">101.3 кПа</span>
+                                    </div>
+                                    <button class="control-btn increase-pressure">
+                                        <i class="fas fa-plus"></i> Увеличить давление
+                                    </button>
+                                </div>
+                                <div class="experiment-results">
+                                    <div class="result-item">
+                                        <span class="result-label">Давление:</span>
+                                        <span class="result-value" id="expPressure">101.3 кПа</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-label">Температура кипения:</span>
+                                        <span class="result-value" id="expTemp">100.0 °C</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="content-block">
+                    <h3><i class="fas fa-book"></i> Заключение</h3>
+                    <div class="conclusion">
+                        <div class="conclusion-content">
+                            <p>Изучение процессов парообразования и конденсации имеет фундаментальное значение для понимания множества природных явлений и технологических процессов.</p>
+                            
+                            <div class="key-findings">
+                                <h4><i class="fas fa-check-circle"></i> Ключевые выводы:</h4>
+                                <ul>
+                                    <li>Испарение происходит при любой температуре с поверхности жидкости</li>
+                                    <li>Кипение — интенсивное парообразование во всем объеме при определенной температуре</li>
+                                    <li>Конденсация — обратный процесс с выделением теплоты</li>
+                                    <li>Температура кипения зависит от внешнего давления</li>
+                                    <li>Эти процессы широко используются в технике и быту</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="project-signature">
+                                <div class="signature-card">
+                                    <div class="signature-header">
+                                        <i class="fas fa-graduation-cap"></i>
+                                        <h4>Учебный проект выполнил</h4>
+                                    </div>
+                                    <div class="signature-body">
+                                        <p class="student-name">Зайцев Алексей</p>
+                                        <p class="student-info">Ученик 8В класса</p>
+                                        <p class="school-info">МБОУ ЦО №6</p>
+                                        <p class="year-info">2025-2026 учебный год</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-atom"></i> Учебный проект</h3>
+                    <p>"Парообразование: процессы, механизмы, применение"</p>
+                    <div class="project-details">
+                        <p><i class="fas fa-user-graduate"></i> Выполнил: Зайцев Алексей</p>
+                        <p><i class="fas fa-chalkboard-teacher"></i> Проверила: Булаткина О.Е.</p>
+                        <p><i class="fas fa-calendar-alt"></i> 2025-2026 учебный год</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3><i class="fas fa-sitemap"></i> Навигация</h3>
+                    <ul class="footer-nav">
+                        <li><a href="#title"><i class="fas fa-home"></i> Титульный лист</a></li>
+                        <li><a href="#evaporation"><i class="fas fa-tint"></i> Испарение</a></li>
+                        <li><a href="#boiling"><i class="fas fa-thermometer-full"></i> Кипение</a></li>
+                        <li><a href="#condensation"><i class="fas fa-cloud"></i> Конденсация</a></li>
+                        <li><a href="#factors"><i class="fas fa-chart-line"></i> Факторы влияния</a></li>
+                        <li><a href="#applications"><i class="fas fa-industry"></i> Применение</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3><i class="fas fa-book"></i> Ресурсы</h3>
+                    <ul class="resources-list">
+                        <li><i class="fas fa-file-alt"></i> Учебник физики 8 класс</li>
+                        <li><i class="fas fa-video"></i> Видеоуроки по теме</li>
+                        <li><i class="fas fa-flask"></i> Виртуальные лабораторные</li>
+                        <li><i class="fas fa-question-circle"></i> Тесты для самопроверки</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025-2026 Учебный проект по физике. Сайт создан в образовательных целях.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- КНОПКА НАВЕРХ -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
